@@ -1,0 +1,15 @@
+CITY HOSPITAL - LABORATORY REPORT            (FICTIONAL SAMPLE DATA)
+--------------------------------------------------------------------
+Patient     : Anita Sharma          Patient ID : CH-2026-04417
+Age / Sex   : 34 / F                Ward       : 3B
+Collected   : 24-Nov-2026 08:15     Reported   : 24-Nov-2026 13:40
+
+Test                     Result      Units        Reference range
+Haemoglobin              12.8        g/dL         12.0 - 15.5
+WBC count                7,200       /uL          4,000 - 11,000
+Platelets                2.6         lakh/uL      1.5 - 4.5
+Fasting blood glucose    96          mg/dL        70 - 100
+HbA1c                    5.4         %            < 5.7
+
+Remarks: All values within normal limits.
+Verified by: Dr. R. Menon, MD (Pathology)

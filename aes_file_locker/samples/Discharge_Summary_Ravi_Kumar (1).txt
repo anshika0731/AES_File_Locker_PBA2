@@ -1,0 +1,15 @@
+CITY HOSPITAL - DISCHARGE SUMMARY            (FICTIONAL SAMPLE DATA)
+--------------------------------------------------------------------
+Patient   : Ravi Kumar               Patient ID : CH-2026-03892
+Admitted  : 18-Nov-2026              Discharged : 22-Nov-2026
+Diagnosis : Community-acquired pneumonia (right lower lobe)
+
+Course in hospital:
+  IV antibiotics for 4 days; fever settled by day 2.
+  Chest X-ray on day 4 shows resolving consolidation.
+
+Advice on discharge:
+  Complete oral antibiotics for 5 more days.
+  Review in OPD after 1 week with repeat chest X-ray.
+
+Consultant: Dr. S. Iyer, MD (Pulmonology)
